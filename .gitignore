@@ -1,0 +1,9 @@
+.vscode/
+
+option_pricing
+*.exe
+*.o
+*.out
+
+build/
+dist/
